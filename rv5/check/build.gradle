@@ -1,0 +1,8 @@
+repositories { mavenCentral() }
+configurations { cli }
+dependencies {
+ cli 'de.femtopedia.dex2jar:dex-translator:2.4.39'
+ cli 'org.jetbrains.kotlin:kotlin-stdlib:2.2.10'
+ cli "org.slf4j:slf4j-api:1.7.30"
+}
+tasks.register('libs',Copy) { from configurations.cli; into 'lib' }

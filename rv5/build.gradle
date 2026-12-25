@@ -1,0 +1,7 @@
+repositories { mavenCentral() }
+configurations { cli }
+dependencies {
+ cli 'org.smali:baksmali:2.5.2'
+ cli 'org.smali:smali:2.5.2'
+}
+tasks.register('libs',Copy) { from configurations.cli; into 'lib' }
